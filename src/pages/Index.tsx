@@ -59,35 +59,35 @@ const ValentinePage = () => {
 
   if (accepted) {
     return (
-      <div className="min-h-screen valentine-gradient flex flex-col items-center justify-center relative overflow-hidden px-4">
+      <div className="h-screen valentine-gradient flex flex-col items-center justify-center relative overflow-hidden px-4">
         {showConfetti && <Confetti />}
         <FloatingHearts />
 
         <div className="z-10 text-center animate-[scale-in_0.5s_ease-out]">
-          <h1 className="text-5xl sm:text-7xl font-display text-primary mb-4 animate-pulse-heart">
+          <h1 className="text-4xl sm:text-6xl font-display text-primary mb-2 animate-pulse-heart">
             Yaaay! 🎉
           </h1>
-          <p className="text-xl sm:text-2xl font-body text-foreground mb-8 font-medium">
+          <p className="text-lg sm:text-xl font-body text-foreground mb-4 font-medium">
             I knew you'd say yes! ❤️
           </p>
 
-          <div className="relative mx-auto mb-8 max-w-md">
-            <div className="absolute -inset-3 rounded-3xl bg-gradient-to-r from-valentine-rose via-valentine-pink to-valentine-gold opacity-60 blur-lg" />
+          <div className="relative mx-auto mb-4 max-w-[280px] sm:max-w-xs">
+            <div className="absolute -inset-2 rounded-2xl bg-gradient-to-r from-valentine-rose via-valentine-pink to-valentine-gold opacity-60 blur-lg" />
             <img
               src={valentineImage}
               alt="Valentine couple"
-              className="relative rounded-2xl shadow-2xl w-full object-cover"
+              className="relative rounded-xl shadow-2xl w-full object-cover max-h-[40vh]"
             />
           </div>
 
-          <p className="text-2xl sm:text-3xl font-display text-primary mt-6">
+          <p className="text-xl sm:text-2xl font-display text-primary mt-3">
             Happy Valentine's Day, My Love! 💕
           </p>
-          <p className="text-base sm:text-lg font-body text-muted-foreground mt-3">
+          <p className="text-sm sm:text-base font-body text-muted-foreground mt-1">
             You make every day feel like Valentine's Day 🌹
           </p>
 
-          <div className="mt-6 flex items-center justify-center gap-2 text-muted-foreground">
+          <div className="mt-3 flex items-center justify-center gap-2 text-muted-foreground">
             <span className="inline-block w-2 h-2 rounded-full bg-valentine-rose animate-pulse" />
             <span className="text-sm font-body">Playing our song...</span>
             <span className="text-lg">🎵</span>
@@ -98,23 +98,23 @@ const ValentinePage = () => {
   }
 
   return (
-    <div className="min-h-screen valentine-gradient flex flex-col items-center justify-center relative overflow-hidden px-4">
+    <div className="h-screen valentine-gradient flex flex-col items-center justify-center relative overflow-hidden px-4">
       <FloatingHearts />
 
       <div className="z-10 text-center" ref={containerRef}>
         {/* Big heart */}
-        <div className="text-8xl sm:text-9xl mb-6 animate-pulse-heart select-none">
+        <div className="text-7xl sm:text-8xl mb-4 animate-pulse-heart select-none">
           💝
         </div>
 
-        <h1 className="text-4xl sm:text-6xl lg:text-7xl font-display text-primary mb-4 leading-tight">
+        <h1 className="text-3xl sm:text-5xl lg:text-6xl font-display text-primary mb-2 leading-tight">
           Will You Be
         </h1>
-        <h1 className="text-5xl sm:text-7xl lg:text-8xl font-display text-valentine-deep mb-10 leading-tight">
+        <h1 className="text-4xl sm:text-6xl lg:text-7xl font-display text-valentine-deep mb-6 leading-tight">
           My Valentine?
         </h1>
 
-        <p className="text-base sm:text-lg font-body text-muted-foreground mb-12 max-w-md mx-auto">
+        <p className="text-sm sm:text-base font-body text-muted-foreground mb-8 max-w-md mx-auto">
           Every moment with you is a gift. I can't imagine spending this day with anyone else... 💕
         </p>
 
