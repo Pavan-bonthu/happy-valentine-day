@@ -17,15 +17,14 @@ const ValentinePage = () => {
   const moveCountRef = useRef(0);
 
   const moveNoButton = useCallback(() => {
-    if (!containerRef.current) return;
-    const container = containerRef.current.getBoundingClientRect();
     const buttonWidth = 160;
     const buttonHeight = 56;
-    const maxX = container.width - buttonWidth - 20;
-    const maxY = 200;
+    const padding = 20;
+    const maxX = window.innerWidth - buttonWidth - padding;
+    const maxY = window.innerHeight - buttonHeight - padding;
 
-    const newX = Math.random() * maxX - maxX / 2;
-    const newY = -(Math.random() * maxY + 50);
+    const newX = padding + Math.random() * (maxX - padding);
+    const newY = padding + Math.random() * (maxY - padding);
 
     setNoPosition({ x: newX, y: newY });
     setHasMovedNo(true);
@@ -138,10 +137,11 @@ const ValentinePage = () => {
             onTouchStart={moveNoButton}
             className="valentine-btn-no"
             style={{
-              transform: hasMovedNo
-                ? `translate(${noPosition.x}px, ${noPosition.y}px)`
-                : "translate(0, 0)",
-              transition: "transform 0.2s ease-out",
+              position: hasMovedNo ? "fixed" : "relative",
+              left: hasMovedNo ? `${noPosition.x}px` : undefined,
+              top: hasMovedNo ? `${noPosition.y}px` : undefined,
+              zIndex: 50,
+              transition: "left 0.3s ease-out, top 0.3s ease-out",
             }}
           >
             No 😢

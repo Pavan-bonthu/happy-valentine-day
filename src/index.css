@@ -134,10 +134,10 @@
   }
 
   .valentine-btn-no {
-    @apply px-10 py-4 rounded-full text-lg font-semibold transition-all duration-75;
+    @apply px-10 py-4 rounded-full text-lg font-semibold;
     background: hsl(var(--muted));
     color: hsl(var(--muted-foreground));
-    position: absolute;
+    cursor: pointer;
   }
 }
 
