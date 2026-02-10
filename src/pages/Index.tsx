@@ -1,7 +1,7 @@
 import { useState, useCallback, useRef, useEffect } from "react";
 import FloatingHearts from "@/components/FloatingHearts";
 import Confetti from "@/components/Confetti";
-import valentineImage from "@/assets/valentine-couple.jpg";
+import valentineImage from "/public/valentine.jpg";
 
 const LOVE_SONG_URL = "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3";
 
