@@ -1,9 +1,9 @@
 import { useState, useCallback, useRef, useEffect } from "react";
 import FloatingHearts from "@/components/FloatingHearts";
 import Confetti from "@/components/Confetti";
-import valentineImage from "/public/valentine.jpg";
+import valentineImage from "/public/WhatsApp Image 2026-02-14 at 6.57.31 PM.jpeg";
 
-const LOVE_SONG_URL = "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3";
+const LOVE_SONG_URL = "/public/nuvvunte-chaley_yD7LeD6s.mp3";
 
 const ValentinePage = () => {
   const [accepted, setAccepted] = useState(false);
