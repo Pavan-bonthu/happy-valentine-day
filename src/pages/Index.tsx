@@ -17,7 +17,7 @@ const ValentinePage = () => {
   const moveCountRef = useRef(0);
 
   const moveNoButton = useCallback(() => {
-    const buttonWidth = 160;
+    const buttonWidth = 159;
     const buttonHeight = 56;
     const padding = 20;
     const maxX = window.innerWidth - buttonWidth - padding;
